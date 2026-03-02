@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Scientific Calculator UI</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Roboto Mono', monospace;
+}
+
+body{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  background: #dcdcdc;
+}
+
+.calculator{
+  width:420px;
+  background: #3b3b3b;
+  padding:25px;
+  border-radius:15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+}
+
+/* Display */
+.display{
+  width:100%;
+  height:60px;
+  background:#d3d3c0;
+  color:#000;
+  border-radius:5px;
+  text-align:right;
+  font-size:24px;
+  padding:10px;
+  margin-bottom:15px;
+}
+
+/* Buttons Grid */
+.buttons{
+  display:grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap:10px;
+}
+
+/* Common button style */
+button{
+  height:50px;
+  border:none;
+  border-radius:5px;
+  font-size:16px;
+  font-weight:500;
+  cursor:pointer;
+  transition: 0.2s;
+  color:white;
+}
+
+/* Number buttons */
+.number{
+  background: #4d4d4d;
+}
+
+.number:hover{
+  background: #666666;
+}
+
+/* Operator buttons */
+.operator{
+  background:#a07c5a;
+}
+
+.operator:hover{
+  background:#c08c6a;
+}
+
+/* Function buttons (sin, cos, etc.) */
+.function{
+  background:#6b6b6b;
+}
+
+.function:hover{
+  background:#888888;
+}
+
+/* Equal button */
+.equal{
+  background:#ff6600;
+  color:white;
+  grid-column: span 2;
+}
+
+.equal:hover{
+  background:#ff8533;
+}
+</style>
+</head>
+<body>
+
+<div class="calculator">
+
+  <input type="text" class="display" value="0" disabled>
+
+  <div class="buttons">
+    <!-- Row 1 -->
+    <button class="function">Rad</button>
+    <button class="function">2nd</button>
+    <button class="function">(</button>
+    <button class="function">)</button>
+    <button class="function">%</button>
+    <button class="function">mc</button>
+
+    <!-- Row 2 -->
+    <button class="function">m+</button>
+    <button class="function">m-</button>
+    <button class="function">mr</button>
+    <button class="function">C</button>
+    <button class="operator">+/-</button>
+    <button class="operator">÷</button>
+
+    <!-- Row 3 -->
+    <button class="function">1/x</button>
+    <button class="function">x²</button>
+    <button class="function">x³</button>
+    <button class="function">yˣ</button>
+    <button class="function">xʸ</button>
+    <button class="operator">×</button>
+
+    <!-- Row 4 -->
+    <button class="function">√x</button>
+    <button class="function">³√x</button>
+    <button class="function">1/y</button>
+    <button class="function">log</button>
+    <button class="number">7</button>
+    <button class="number">8</button>
+
+    <!-- Row 5 -->
+    <button class="number">9</button>
+    <button class="operator">-</button>
+    <button class="function">sin</button>
+    <button class="function">cos</button>
+    <button class="function">tan</button>
+    <button class="function">log₂</button>
+
+    <!-- Row 6 -->
+    <button class="number">4</button>
+    <button class="number">5</button>
+    <button class="number">6</button>
+    <button class="operator">+</button>
+    <button class="function">sin⁻¹</button>
+    <button class="function">cos⁻¹</button>
+
+    <!-- Row 7 -->
+    <button class="number">1</button>
+    <button class="number">2</button>
+    <button class="number">3</button>
+    <button class="equal">=</button>
+    <button class="function">tan⁻¹</button>
+    <button class="function">x²</button>
+
+    <!-- Row 8 -->
+    <button class="number">0</button>
+    <button class="number">.</button>
+    <button class="function">EE</button>
+    <button class="function">Rand</button>
+    <button class="operator">,</button>
+    <button class="operator">±</button>
+  </div>
+
+</div>
+
+</body>
+</html>

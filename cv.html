@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anshara Zahoor CV</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<!-- Font Awesome Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:#0d2a4d;
+    display:flex;
+    justify-content:center;
+    padding:40px;
+}
+
+.outer{
+    background:#e7eaef;
+    padding:30px;
+    border-radius:35px;
+    width:950px;
+}
+
+.main{
+    background:#142f55;
+    border-radius:30px;
+    padding:40px;
+    color:#ffffff;
+}
+
+.header{
+    display:flex;
+    align-items:center;
+    gap:35px;
+}
+
+.profile-box{
+    background:#e7eaef;
+    padding:18px;
+    border-radius:25px;
+}
+
+.profile-img{
+    width:180px;
+    height:180px;
+    border-radius:20px;
+    object-fit:cover;
+}
+
+.name h1{
+    font-size:52px;
+    font-weight:700;
+    line-height:1.1;
+}
+
+.name h3{
+    font-weight:400;
+    letter-spacing:2px;
+    margin:10px 0 15px;
+    color:#d6dbe3;
+}
+
+.about-pill{
+    background:#1f4274;
+    padding:15px 20px;
+    border-radius:18px;
+    font-size:14px;
+    max-width:420px;
+}
+
+.contact{
+    margin-top:30px;
+    background:#e7eaef;
+    color:#142f55;
+    border-radius:40px;
+    padding:14px 20px;
+    display:flex;
+    justify-content:space-between;
+    font-size:14px;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+.contact div{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.content{
+    margin-top:35px;
+    display:grid;
+    grid-template-columns:1fr 2fr;
+    gap:30px;
+}
+
+.card{
+    background:#1f4274;
+    padding:25px;
+    border-radius:25px;
+    margin-bottom:20px;
+}
+
+.card h2{
+    background:#e7eaef;
+    color:#142f55;
+    display:inline-block;
+    padding:6px 18px;
+    border-radius:20px;
+    font-size:14px;
+    margin-bottom:20px;
+}
+
+.skills ul{
+    list-style:disc;
+    padding-left:20px;
+    font-size:14px;
+}
+
+.lang{
+    margin-bottom:15px;
+    font-size:14px;
+}
+
+.bar{
+    height:8px;
+    background:#ffffff40;
+    border-radius:10px;
+    margin-top:5px;
+    overflow:hidden;
+}
+
+.bar span{
+    display:block;
+    height:100%;
+    background:#ffffff;
+}
+
+.experience{
+    background:#1f4274;
+    padding:30px;
+    border-radius:25px;
+}
+
+.experience h2{
+    background:#e7eaef;
+    color:#142f55;
+    display:inline-block;
+    padding:6px 18px;
+    border-radius:20px;
+    font-size:14px;
+    margin-bottom:25px;
+}
+
+.job{
+    margin-bottom:25px;
+}
+
+.job h4{
+    display:flex;
+    justify-content:space-between;
+    font-size:15px;
+    font-weight:600;
+}
+
+.job p{
+    margin-top:8px;
+    font-size:14px;
+    color:#d6dbe3;
+}
+
+@media(max-width:900px){
+    .outer{
+        width:100%;
+    }
+    .content{
+        grid-template-columns:1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="outer">
+<div class="main">
+
+    <!-- HEADER -->
+    <div class="header">
+        <div class="profile-box">
+           <img src="my.jpeg" class="profile-img" alt="Profile Image">
+        </div>
+
+        <div class="name">
+            <h1>Anshara<br>Zahoor</h1>
+            <h3>WEBSITE ENGINEER</h3>
+
+            <div class="about-pill">
+                Passionate Web Engineer and Computer Science student at Air University.
+                Dedicated to building modern, responsive, and user-friendly web applications
+                with clean design and efficient code.
+            </div>
+        </div>
+    </div>
+
+    <!-- CONTACT -->
+    <div class="contact">
+        <div><i class="fa-solid fa-phone"></i> 0302-1208901</div>
+        <div><i class="fa-solid fa-envelope"></i> anshara@email.com</div>
+        <div><i class="fa-solid fa-globe"></i> medium.com</div>
+    </div>
+
+    <!-- CONTENT -->
+    <div class="content">
+
+       
+        <div>
+
+            <div class="card">
+                <h2>Education</h2>
+                <p><strong>Bachelor of Computer Science</strong></p>
+                <p>Air University</p>
+                <p>2024 – 2028</p>
+            </div>
+
+            <div class="card skills">
+                <h2>Skills</h2>
+                <ul>
+                    <li>Website Design</li>
+                    <li>Software Development</li>
+                    <li>Modern UI Design</li>
+                    <li>Mobile Development</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h2>Languages</h2>
+
+                <div class="lang">English
+                    <div class="bar"><span style="width:90%"></span></div>
+                </div>
+
+                <div class="lang">Urdu
+                    <div class="bar"><span style="width:95%"></span></div>
+                </div>
+
+                <div class="lang">Pashto
+                    <div class="bar"><span style="width:70%"></span></div>
+                </div>
+
+                <div class="lang">Arabic
+                    <div class="bar"><span style="width:60%"></span></div>
+                </div>
+
+            </div>
+
+        </div>
+
+      
+        <div class="experience">
+            <h2>Experience</h2>
+
+            <div class="job">
+                <h4>Website Designer <span>2023 – Present</span></h4>
+                <p>
+                Designed and developed responsive web applications and academic projects,
+                focusing on UI/UX design and backend integration.
+                </p>
+            </div>
+
+            <div class="job">
+                <h4>Junior Mobile Developer <span>2024 – Present</span></h4>
+                <p>
+                Creating mobile applications with visually appealing UI and proper functionality.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+</div>
+
+</body>
+</html>
